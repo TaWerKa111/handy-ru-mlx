@@ -1,0 +1,26 @@
+# Python & MLX runtime
+__pycache__/
+*.py[cod]
+editor-env/
+.venv/
+
+# Local secrets & runtime state
+local.json
+settings_store.json
+*.sock
+*.lock
+permission.txt
+history.db
+recordings/
+
+# Large model weights (downloaded via scripts/download-models.sh)
+*.gguf
+*.safetensors
+*.bin
+models/
+Qwen*/
+
+# macOS & backups
+.DS_Store
+*.bak
+before-*
