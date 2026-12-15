@@ -156,7 +156,7 @@ else
 fi
 
 EDITOR_PLIST="$LAUNCH_DIR/local.handy.qwen-editor.plist"
-sed "s|__HOME__|$HOME|g" "$ROOT_DIR/launchagents/local.handy.qwen-editor.plist.tmpl" > "$EDITOR_PLIST"
+sed "s|__HOME__|$HOME|g" "$ROOT_DIR/launchd/local.handy.qwen-editor.plist.tmpl" > "$EDITOR_PLIST"
 chmod 600 "$EDITOR_PLIST"
 
 if [[ "$NO_START" -eq 0 ]]; then
