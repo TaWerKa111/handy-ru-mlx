@@ -99,6 +99,10 @@ curl -H "Authorization: Bearer $TOKEN" http://127.0.0.1:61966/status
 ./uninstall.sh
 ```
 
+## См. также
+
+- **[macos-dev-dotfiles](https://github.com/TaWerKa111/macos-dev-dotfiles)** — разработческая среда macOS Apple Silicon (`Brewfile`, `Ghostty`, `Zsh`, `Git` + `delta`/`difftastic`, `Atuin`, `Neovim`).
+
 ## Лицензия
 
 [MIT](LICENSE)
