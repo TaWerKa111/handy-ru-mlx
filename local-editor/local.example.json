@@ -1,0 +1,20 @@
+{
+  "port": 61966,
+  "model": "Qwen2.5-1.5B-Instruct-4bit",
+  "token": "REPLACE_WITH_LOCAL_TOKEN",
+  "prompt_backend": "opencode",
+  "post_process_backend": "opencode",
+  "post_process_mode": "en_prompt",
+  "route_backend": "opencode",
+  "opencode_model": "opencode-go/claude-haiku-5-5",
+  "translate_model": "opencode-go/claude-haiku-5-5",
+  "opencode_modes": ["clear", "expert", "en_prompt"],
+  "opencode_fewshots": false,
+  "opencode_timeout": 10,
+  "opencode_api_key": "",
+  "lazy_local_model": true,
+  "idle_unload_seconds": 300,
+  "bg_prompt_enabled": false,
+  "evolve_enabled": true,
+  "evolve_interval": 25
+}

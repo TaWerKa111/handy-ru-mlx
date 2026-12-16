@@ -24,3 +24,7 @@ Qwen*/
 .DS_Store
 *.bak
 before-*
+
+evolve_buffer.json
+evolve.log
+local.json
