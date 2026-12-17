@@ -9,6 +9,8 @@
 
 > Fully offline Russian/English developer dictation kit for Apple Silicon Macs: Handy ASR (`GigaAM-Multilingual-v2`) + deterministic RU→IT terminology hook + speculative MLX `Qwen3-4B-Instruct-4bit` post-processing server with a strict anti-hallucination guard.
 
+![handy-ru-mlx demo](./assets/demo.gif)
+
 ## Зачем это нужно
 
 Обычное распознавание речи на русском плохо справляется с разработческим сленгом (*«смержи пул реквест в дев»*, *«подними докер компоуз»*, *«ворктри»*, *«тайп скрипт»*), а облачные LLM для постобработки добавляют задержку и отправляют диктовку наружу.
