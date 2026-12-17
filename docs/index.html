@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>handy-ru-mlx — 100% Local RU/EN Developer Voice Dictation on Apple Silicon</title>
+  <meta name="description" content="Offline Russian/English voice dictation stack for macOS Apple Silicon: Handy + GigaAM-Multilingual-v2 + fast Qwen3-4B MLX editor with anti-hallucination guard and IT dictionary." />
+  <link rel="canonical" href="https://tawerka111.github.io/handy-ru-mlx/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="handy-ru-mlx — Local RU/EN Developer Voice Dictation on Apple Silicon" />
+  <meta property="og:description" content="Handy + GigaAM v2 (Metal) + deterministic RU→IT slang hook + speculative Qwen3-4B MLX server with strict anti-hallucination guard." />
+  <meta property="og:url" content="https://tawerka111.github.io/handy-ru-mlx/" />
+  <meta property="og:image" content="https://raw.githubusercontent.com/TaWerKa111/handy-ru-mlx/main/assets/demo.gif" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="handy-ru-mlx — Offline Apple Silicon Voice Stack for Developers" />
+  <meta name="twitter:description" content="100% local GigaAM-v2 + Qwen3-4B MLX + IT terminology hook. Zero cloud latency." />
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/TaWerKa111/handy-ru-mlx/main/assets/demo.gif" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "handy-ru-mlx",
+    "operatingSystem": "macOS 13+ (Apple Silicon)",
+    "applicationCategory": "DeveloperApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "url": "https://tawerka111.github.io/handy-ru-mlx/",
+    "downloadUrl": "https://github.com/TaWerKa111/handy-ru-mlx",
+    "license": "https://opensource.org/licenses/MIT"
+  }
+  </script>
+  <style>
+    :root { --bg:#0b0f17; --card:#161b22; --border:rgba(240,246,252,.12); --text:#e6edf3; --muted:#8b949e; --accent:#58a6ff; --green:#3fb950; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    .wrap { max-width:860px; margin:0 auto; padding:48px 20px 64px; }
+    .badge { display:inline-block; font-size:12px; font-weight:600; color:var(--accent); background:rgba(88,166,255,.14); border:1px solid rgba(88,166,255,.35); padding:3px 10px; border-radius:999px; margin-bottom:14px; }
+    h1 { font-size:clamp(28px,5vw,42px); line-height:1.15; margin:0 0 14px; letter-spacing:-.02em; }
+    .lead { font-size:18px; color:var(--muted); margin:0 0 26px; max-width:700px; }
+    .cta { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:32px; }
+    .btn { display:inline-flex; align-items:center; gap:8px; padding:10px 18px; border-radius:9px; font-weight:600; text-decoration:none; font-size:14px; }
+    .btn-primary { background:var(--accent); color:#0b0f17; }
+    .btn-secondary { background:var(--card); color:var(--text); border:1px solid var(--border); }
+    .demo { width:100%; border-radius:14px; border:1px solid var(--border); display:block; margin-bottom:32px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-bottom:32px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px 18px; }
+    .card h3 { margin:0 0 6px; font-size:15px; }
+    .card p { margin:0; color:var(--muted); font-size:13.5px; }
+    pre { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:14px 16px; overflow-x:auto; font-size:13px; color:#c9d1d9; }
+    footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+    footer a { color:var(--accent); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">100% Offline • Apple Silicon MLX • MIT License</span>
+    <h1>Local RU/EN voice dictation built for developers.</h1>
+    <p class="lead">Handy + GigaAM-Multilingual-v2 on Metal + deterministic RU→IT terminology hook + speculative Qwen3-4B MLX editor with a strict anti-hallucination guard.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://github.com/TaWerKa111/handy-ru-mlx">Get Started on GitHub</a>
+      <a class="btn btn-secondary" href="https://github.com/TaWerKa111/handy-ru-mlx#установка-за-1-команду">Русская документация</a>
+    </div>
+    <img class="demo" src="https://raw.githubusercontent.com/TaWerKa111/handy-ru-mlx/main/assets/demo.gif" alt="handy-ru-mlx pipeline demo: GigaAM v2 ASR, RU-to-IT hook, and Qwen3-4B MLX with guard.py" />
+    <section class="grid">
+      <div class="card"><h3>IT Slang Dictionary</h3><p>Normalizes dictated Russian dev/git terms (PR, dev, worktree, unit tests, Docker Compose) in ~4 ms.</p></div>
+      <div class="card"><h3>Speculative MLX Qwen3-4B</h3><p>Pre-cached KV prefix + lookup drafting keeps local post-processing fast and auto-unloads on idle.</p></div>
+      <div class="card"><h3>Anti-Hallucination Guard</h3><p>Blocks dropped negations, broken URLs/paths, or assistant-style replies — falls back safely on mismatch.</p></div>
+    </section>
+    <h2>Install in one command (macOS Apple Silicon)</h2>
+    <pre><code>git clone https://github.com/TaWerKa111/handy-ru-mlx.git
+cd handy-ru-mlx
+./install.sh</code></pre>
+    <footer>
+      <span>100% local • No cloud APIs • MIT License.</span>
+      <span><a href="https://github.com/TaWerKa111/handy-ru-mlx">GitHub</a> · <a href="https://github.com/TaWerKa111">More projects</a></span>
+    </footer>
+  </main>
+</body>
+</html>
