@@ -1,5 +1,10 @@
 # handy-ru-mlx
 
+[![macOS 13+ Apple Silicon](https://img.shields.io/badge/macOS-Apple%20Silicon-black?style=flat-square&logo=apple)](https://github.com/TaWerKa111/handy-ru-mlx)
+[![MLX](https://img.shields.io/badge/MLX-Qwen3--4B-blue?style=flat-square)](https://github.com/ml-explore/mlx)
+[![ASR](https://img.shields.io/badge/ASR-GigaAM--v2-purple?style=flat-square)](https://github.com/TaWerKa111/handy-ru-mlx)
+[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
+
 100% локальный голосовой ввод для русскоязычных разработчиков на **macOS (Apple Silicon)**: **[Handy](https://handy.computer/) + GigaAM-Multilingual-v2 + быстрый локальный Qwen3-4B MLX редактор + словарь IT-терминов**.
 
 > Fully offline Russian/English developer dictation kit for Apple Silicon Macs: Handy ASR (`GigaAM-Multilingual-v2`) + deterministic RU→IT terminology hook + speculative MLX `Qwen3-4B-Instruct-4bit` post-processing server with a strict anti-hallucination guard.
