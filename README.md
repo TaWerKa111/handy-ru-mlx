@@ -4,6 +4,10 @@
 [![MLX](https://img.shields.io/badge/MLX-Qwen3--4B-blue?style=flat-square)](https://github.com/ml-explore/mlx)
 [![ASR](https://img.shields.io/badge/ASR-GigaAM--v2-purple?style=flat-square)](https://github.com/dadg-tech/handy-ru-mlx)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
+[![Discussions](https://img.shields.io/badge/GitHub-Discussions-9cff48?style=flat-square&logo=github&logoColor=black)](https://github.com/dadg-tech/handy-ru-mlx/discussions)
+[![Support via Tribute](https://img.shields.io/badge/Support-Tribute-22b8ff?style=flat-square&logo=telegram&logoColor=white)](https://web.tribute.tg/d/WNc)
+
+> **Бесплатно, 100% локально и с открытым кодом — берите и пользуйтесь!** Всё работает прямо на вашем Mac без облака и подписок. Вопросы и идеи — в [Discussions](https://github.com/dadg-tech/handy-ru-mlx/discussions).
 
 100% локальный голосовой ввод для русскоязычных разработчиков на **macOS (Apple Silicon)**: **[Handy](https://handy.computer/) + GigaAM-Multilingual-v2 + быстрый локальный Qwen3-4B MLX редактор + словарь IT-терминов**.
 
@@ -50,7 +54,7 @@ Microphone -> Handy.app (GigaAM-Multilingual-v2 on Metal)
 ## Установка за 1 команду
 
 ```bash
-git clone https://github.com/TaWerKa111/handy-ru-mlx.git
+git clone https://github.com/dadg-tech/handy-ru-mlx.git
 cd handy-ru-mlx
 ./install.sh
 ```
@@ -113,3 +117,11 @@ curl -H "Authorization: Bearer $TOKEN" http://127.0.0.1:61966/status
 ## Лицензия
 
 [MIT](LICENSE)
+
+---
+
+## Поддержать проект
+
+Проект полностью бесплатный и открытый — пользуйтесь на здоровье, форкайте и делитесь с коллегами.
+
+Если голосовой ввод экономит вам время каждый день, буду рад поддержке на кофе через **[Tribute](https://web.tribute.tg/d/WNc)** ([открыть в Telegram](https://t.me/tribute/app?startapp=dWNc)) ☕
