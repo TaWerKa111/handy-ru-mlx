@@ -120,6 +120,17 @@ curl -H "Authorization: Bearer $TOKEN" http://127.0.0.1:61966/status
 
 ---
 
+## Другие проекты DADG Labs
+
+- [LocalLLMBar](https://github.com/dadg-tech/LocalLLMBar) — Мониторинг и выгрузка локальных моделей на Apple Silicon
+- [MicPin (SteadyMic)](https://github.com/TaWerKa111/MicPin) — Фиксация выбранного микрофона при подключении AirPods
+- [local-kb](https://github.com/dadg-tech/local-kb) — Локальная база знаний для агентов разработки
+- [sync-harnesses](https://github.com/dadg-tech/sync-harnesses) — Синхронизация правил и настроек MCP для агентов
+- [Check-in MCP](https://github.com/dadg-tech/checkin-mcp) — Доступ на чтение к гаражу Check-in через MCP
+- [Корзина](https://github.com/dadg-tech/vkusvill-codex-marketplace) — Списки продуктов и сравнение магазинов в Codex
+
+[Все проекты DADG Labs](https://dadg-tech.github.io)
+
 ## Поддержать проект
 
 Проект полностью бесплатный и открытый — пользуйтесь на здоровье, форкайте и делитесь с коллегами.
