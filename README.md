@@ -1,8 +1,8 @@
 # handy-ru-mlx
 
-[![macOS 13+ Apple Silicon](https://img.shields.io/badge/macOS-Apple%20Silicon-black?style=flat-square&logo=apple)](https://github.com/TaWerKa111/handy-ru-mlx)
+[![macOS 13+ Apple Silicon](https://img.shields.io/badge/macOS-Apple%20Silicon-black?style=flat-square&logo=apple)](https://github.com/dadg-tech/handy-ru-mlx)
 [![MLX](https://img.shields.io/badge/MLX-Qwen3--4B-blue?style=flat-square)](https://github.com/ml-explore/mlx)
-[![ASR](https://img.shields.io/badge/ASR-GigaAM--v2-purple?style=flat-square)](https://github.com/TaWerKa111/handy-ru-mlx)
+[![ASR](https://img.shields.io/badge/ASR-GigaAM--v2-purple?style=flat-square)](https://github.com/dadg-tech/handy-ru-mlx)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
 
 100% локальный голосовой ввод для русскоязычных разработчиков на **macOS (Apple Silicon)**: **[Handy](https://handy.computer/) + GigaAM-Multilingual-v2 + быстрый локальный Qwen3-4B MLX редактор + словарь IT-терминов**.
@@ -108,7 +108,7 @@ curl -H "Authorization: Bearer $TOKEN" http://127.0.0.1:61966/status
 
 ## См. также
 
-- **[macos-dev-dotfiles](https://github.com/TaWerKa111/macos-dev-dotfiles)** — разработческая среда macOS Apple Silicon (`Brewfile`, `Ghostty`, `Zsh`, `Git` + `delta`/`difftastic`, `Atuin`, `Neovim`).
+- **[macos-dev-dotfiles](https://github.com/dadg-tech/macos-dev-dotfiles)** — разработческая среда macOS Apple Silicon (`Brewfile`, `Ghostty`, `Zsh`, `Git` + `delta`/`difftastic`, `Atuin`, `Neovim`).
 
 ## Лицензия
 
